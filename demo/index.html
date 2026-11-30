@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بيت | Bayt demo</title>
+<style>body{margin:0;padding:1rem;background:#f4faf6;color:#16352a}h1{text-align:center;font-family:serif;font-size:1.5rem;margin:.5rem 0}</style>
+</head>
+<body>
+<h1>بيت</h1>
+<div id="p1"></div><div id="p2"></div>
+<script src="../dist/bayt.min.js"></script>
+<script>
+Bayt.inject();
+var imru = [
+ 'قِفَا نَبْكِ مِنْ ذِكْرَى حَبِيبٍ وَمَنْزِلِ *** بِسِقْطِ اللِّوَى بَيْنَ الدَّخُولِ فَحَوْمَلِ',
+ 'فَتُوضِحَ فَالْمِقْرَاةِ لَمْ يَعْفُ رَسْمُهَا *** لِمَا نَسَجَتْهَا مِنْ جَنُوبٍ وَشَمْأَلِ',
+ 'تَرَى بَعَرَ الْآرَامِ فِي عَرَصَاتِهَا *** وَقِيعَانِهَا كَأَنَّهُ حَبُّ فُلْفُلِ',
+ 'كَأَنِّي غَدَاةَ الْبَيْنِ يَوْمَ تَحَمَّلُوا *** لَدَى سَمُرَاتِ الْحَيِّ نَاقِفُ حَنْظَلِ',
+ 'وُقُوفًا بِهَا صَحْبِي عَلَيَّ مَطِيَّهُمْ *** يَقُولُونَ لَا تَهْلِكْ أَسًى وَتَجَمَّلِ'
+].join('\n');
+var mut = 'عَلَى قَدْرِ أَهْلِ الْعَزْمِ تَأْتِي الْعَزَائِمُ\nوَتَأْتِي عَلَى قَدْرِ الْكِرَامِ الْمَكَارِمُ\nوَتَعْظُمُ فِي عَيْنِ الصَّغِيرِ صِغَارُهَا\nوَتَصْغُرُ فِي عَيْنِ الْعَظِيمِ الْعَظَائِمُ';
+document.getElementById('p1').innerHTML = Bayt.qasida(imru, { title: 'معلقة امرئ القيس' });
+document.getElementById('p2').innerHTML = Bayt.qasida(mut, { title: 'المتنبي' });
+</script>
+</body>
+</html>
