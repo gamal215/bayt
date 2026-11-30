@@ -1,0 +1,16 @@
+{
+  "name": "bayt",
+  "version": "1.0.0",
+  "description": "Tiny dependency-free Arabic poetry layout: a bayt as sadr and ajz in two real columns, numbered qasida, stacks gracefully on phones.",
+  "type": "module",
+  "main": "./dist/bayt.esm.js",
+  "module": "./dist/bayt.esm.js",
+  "unpkg": "./dist/bayt.min.js",
+  "exports": { ".": "./dist/bayt.esm.js" },
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "scripts": { "build": "node build.mjs", "test": "node build.mjs && node --test test/test.mjs" },
+  "keywords": ["arabic", "poetry", "bayt", "qasida", "rtl", "layout", "tashkeel"],
+  "author": "جمال أيمن",
+  "license": "MIT",
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
