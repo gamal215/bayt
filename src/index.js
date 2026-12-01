@@ -1,3 +1,4 @@
+/*! bayt | Copyright 2026 جمال أيمن (Gamal Ayman) | SPDX-License-Identifier: Apache-2.0 */
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const SEP = /\s*(?:\*{3}|…|\.{3}|\||\t)\s*/;
 
