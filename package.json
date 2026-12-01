@@ -7,10 +7,10 @@
   "module": "./dist/bayt.esm.js",
   "unpkg": "./dist/bayt.min.js",
   "exports": { ".": "./dist/bayt.esm.js" },
-  "files": ["dist", "src", "README.md", "LICENSE"],
+  "files": ["dist", "src", "README.md", "LICENSE", "NOTICE"],
   "scripts": { "build": "node build.mjs", "test": "node build.mjs && node --test test/test.mjs" },
   "keywords": ["arabic", "poetry", "bayt", "qasida", "rtl", "layout", "tashkeel"],
   "author": "جمال أيمن",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "devDependencies": { "esbuild": "^0.25.0" }
 }
