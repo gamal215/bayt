@@ -1,5 +1,7 @@
 # Bayt (بيت)
 
+> Part of a set of small, dependency-free Arabic tools: **[أدوات عربية](https://gamal215.github.io/arabic-tools/)**.
+
 Tiny, dependency-free layout for Arabic poetry. A bayt is two real columns (sadr and ajz) that meet on a straight central axis. A qasida is a numbered list of them. Heavy tashkeel is not clipped. On a narrow screen it stacks into sadr over an indented ajz instead of cramming two cramped columns. About 2.6 KB minified (about 1.4 KB gzipped).
 
 There is no npm package; use the files in `dist/` straight from this repo. Download `dist/bayt.esm.js` and import it:
